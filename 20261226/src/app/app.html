@@ -1,0 +1,19 @@
+<div>
+  <fieldset>
+    <legend>Calculator</legend>
+    <div>
+      ตัวแปรที่ 1: <input type="number" [(ngModel)]="num1" />
+    </div>
+    <div>
+      Operator (+, -, *, /): <input type="text" [(ngModel)]="operator" />
+    </div>
+    <div>
+      ตัวแปรที่ 2: <input type="number" [(ngModel)]="num2" />
+    </div>
+    <div>
+      <button (click)="calculate()">คำนวน</button>
+    </div>
+  </fieldset>
+</div>
+
+<app-history [results]="results"></app-history>
